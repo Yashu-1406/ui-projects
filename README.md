@@ -1,2 +1,2 @@
 # ui-projects
-Project  Web Application_ Study Portal
+Project  Web Application_ StudyMate
